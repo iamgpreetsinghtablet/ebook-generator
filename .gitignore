@@ -1,0 +1,12 @@
+venv/
+output/
+stories_repo/
+__pycache__/
+*.pyc
+.env
+story_history.db
+story_history.json
+streamlit.log
+generator.log
+*.db-shm
+*.db-wal

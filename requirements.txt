@@ -1,0 +1,9 @@
+openai
+requests
+markdown
+weasyprint
+Pillow
+python-dotenv
+pydantic
+aiohttp
+instagrapi
